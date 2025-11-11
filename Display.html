@@ -1,0 +1,43 @@
+<html>
+
+</html>
+<?php
+session_start();
+$con=new mysqli('localhost','root','','Library',3307);
+if(!$con)
+{
+    die ('couldnt connect:'.mysqli_error());
+}
+
+$sql="SELECT * FROM bookregister ";
+if($data=mysqli_query($con,$sql))
+{
+
+    echo "<table border='2'>";
+    echo "<tr>";
+   echo "<th>Id</th>";
+   echo "<th>Book Name</th>";
+    echo "<th>Author Name</th>";
+    echo "<th>Edition</th>";
+   echo "<th>Publisher</th>";
+    echo "<th>No of copy</th>";
+      echo "</tr>";
+
+    while ($row = mysqli_fetch_array($data))
+    {
+ echo"<tr>";
+    echo"<td>".$row['bkid']."</td>";
+    echo"<td>".$row['bkname']."</td>";
+    echo"<td>".$row['bkauthor']."</td>";
+    echo"<td>".$row['bkedition']."</td>";
+    echo"<td>".$row['bkpublisher']."</td>";
+    echo"<td>".$row['bkcopy']."</td>";
+    echo"<td>"."<a href=edit.php>EDIT</a>"."</td>";
+echo"<td>". "<a href=delete.php>DELETE</a>"."</td>";
+
+echo"</tr>";
+    
+
+    }
+}
+?>

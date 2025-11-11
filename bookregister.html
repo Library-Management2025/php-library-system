@@ -1,0 +1,65 @@
+<html>
+<head>
+<style>
+body
+{
+	  font-weight:bold;
+	  }
+#form {
+border-style:solid;
+border-color:green;
+margin-left:30%;
+margin-right:40%;
+      }
+table
+{
+background-color:#90EE90;
+padding:10%;
+}
+tr
+{
+height:50px;
+}
+th
+{
+color:red;
+font-size:30px;
+text-decoration:underline;
+}
+</style>
+</head>
+<body>
+<form action="regform.php" method="POST"><br>
+<div id="form">
+<table>
+<tr>
+<th colspan=2 align=center>Registration Form</th>
+</tr>
+<tr>
+<td>Book Name:</td>
+<td> <input type=text name="Name"></td>
+</tr>
+<tr>
+<td>Author Name:</td>
+<td><input type=text name="author"></td>
+</tr>
+<tr>
+<td>Edition: </td>
+<td><input type=text name="edition"></td>
+</tr>
+<tr>
+<td>Publisher:</td>
+<td> <textarea id="textarea" name="publisher"></textarea></td>
+</tr>
+<tr>
+<td>No Of Copies:</td>
+<td><input type=text name="copy"></td>
+</tr>
+<tr>
+<td colspan=2 align=center><input type=SUBMIT value=Save id="submit"></td>
+</tr>
+</table>
+</div>
+</form>
+</body>
+</html>
